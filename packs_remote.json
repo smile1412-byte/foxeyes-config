@@ -1,5 +1,5 @@
 {
-  "configVersion": 4,
+  "configVersion": 7,
   "baseUrl": "https://pub-56e0c604e4aa448d97aa73ab4d970696.r2.dev/",
   "packs": [
     {
@@ -295,7 +295,7 @@
       "order": 21,
       "displayName": "Shape.1",
       "stickerCount": 100,
-      "premium": true,
+      "premium": false,
       "enabled": true,
       "storageType": "internal",
       "itemPathPrefix": "eye/21/eye_21",
@@ -350,6 +350,18 @@
       "thumbPath": "thumbs/eye25.png",
       "packversion": "1",
       "zipFileName": "packs/pack_25.zip"
+    },
+    {
+      "order": 26,
+      "displayName": "Frozen",
+      "stickerCount": 99,
+      "premium": true,
+      "enabled": true,
+      "storageType": "local",
+      "itemPathPrefix": "eye/26/eye_26",
+      "thumbPath": "thumbs/eye26.png",
+      "packversion": "1",
+      "zipFileName": "packs/pack_26.zip"
     }
   ]
 }
